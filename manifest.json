@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Alias Reply Catchall",
+  "version": "0.1.0",
+  "description": "When replying to an email this will set a \"Customize From Address...\" with the original recipient. This is useful if you have a catch-all email address.",
+  "author": "Gerben Versluis",
+  "homepage_url": "https://github.com/gversluis/alias-reply-catchall",
+
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "alias-reply-catchall@gversluis.github.io",
+      "strict_min_version": "128.0"
+    }
+  },
+
+  "permissions": [
+    "compose", 
+    "messagesRead", 
+    "accountsRead"
+  ],
+
+  "background": {
+    "scripts": ["background.js"]
+  },
+
+  "icons": {
+    "48": "icons/icon-48.png",
+    "96": "icons/icon-96.png"
+  }
+}
