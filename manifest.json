@@ -4,7 +4,7 @@
   "version": "0.1.0",
   "description": "When replying to an email this will set a \"Customize From Address...\" with the original recipient. This is useful if you have a catch-all email address.",
   "author": "Gerben Versluis",
-  "homepage_url": "https://github.com/gversluis/alias-reply-catchall",
+  "homepage_url": "https://github.com/gversluis/thunderbird-alias-reply-catchall",
 
   "browser_specific_settings": {
     "gecko": {
