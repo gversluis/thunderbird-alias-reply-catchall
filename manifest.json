@@ -1,8 +1,8 @@
 {
   "manifest_version": 3,
   "name": "Alias Reply Catchall",
-  "version": "0.1.0",
-  "description": "When replying to an email this will set a \"Customize From Address...\" with the original recipient. This is useful if you have a catch-all email address.",
+  "version": "0.1.1",
+  "description": "When replying to an email this will set a \"Customize From Address...\" with the original recipient.\nThis is useful when using custom email addresses with plus addressing or a catch-all.\nIf a name is missing it will use the name of the set identity.",
   "author": "Gerben Versluis",
   "homepage_url": "https://github.com/gversluis/thunderbird-alias-reply-catchall",
 
